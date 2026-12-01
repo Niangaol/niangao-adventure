@@ -1,2 +1,2 @@
 /* Public connection address only. Credentials never belong here. */
-window.NIANGAO_AGENT_CONFIG={"apiBase":"https://joan-motors-baseball-requires.trycloudflare.com"};
+window.NIANGAO_AGENT_CONFIG={"apiBase":"https://ruling-settings-highest-dod.trycloudflare.com"};
