@@ -1,2 +1,2 @@
 /* Public connection address only. Credentials never belong here. */
-window.NIANGAO_AGENT_CONFIG={"apiBase":"https://restrictions-her-shipments-call.trycloudflare.com"};
+window.NIANGAO_AGENT_CONFIG={"apiBase":"https://bear-interact-eagle-demo.trycloudflare.com"};
